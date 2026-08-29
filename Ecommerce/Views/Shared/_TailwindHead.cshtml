@@ -1,0 +1,90 @@
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<!-- Poppins + Inter -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+
+<!-- Tailwind CSS Engine (must load BEFORE the config script below) -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          primary: '#e11d48', // GYMGEAR Red
+          'primary-container': '#be123c',
+          'on-primary': '#ffffff',
+          background: 'var(--color-background)',
+          'on-background': 'var(--color-on-background)',
+          surface: 'var(--color-surface)',
+          'on-surface': 'var(--color-on-surface)',
+          'surface-variant': 'var(--color-surface-variant)',
+          'surface-container-low': 'var(--color-surface-container-low)',
+          'surface-container-lowest': 'var(--color-surface-container-lowest)',
+          tertiary: 'var(--color-tertiary)',
+          'tertiary-fixed-dim': 'var(--color-tertiary-fixed-dim)',
+          'outline-variant': 'var(--color-outline-variant)',
+          'inverse-surface': '#1a1c1c'
+        },
+        borderRadius: {
+          DEFAULT: "0.125rem",
+          lg: "0.25rem",
+          xl: "0.5rem",
+          full: "0.75rem"
+        },
+        spacing: {
+          'section-padding': "80px",
+          gutter: "24px",
+          'margin-mobile': "16px",
+          'margin-desktop': "40px",
+          'container-max': "1280px"
+        },
+        fontFamily: {
+          'label-caps': ["Inter", "sans-serif"],
+          'display-lg-mobile': ["Poppins", "sans-serif"],
+          'body-lg': ["Inter", "sans-serif"],
+          'body-md': ["Inter", "sans-serif"],
+          'price-display': ["Poppins", "sans-serif"],
+          'headline-md': ["Poppins", "sans-serif"],
+          'display-lg': ["Poppins", "sans-serif"],
+          'headline-sm': ["Poppins", "sans-serif"]
+        },
+        fontSize: {
+          'label-caps': ["11px", { lineHeight: "1", letterSpacing: "0.1em", fontWeight: "700" }],
+          'display-lg-mobile': ["32px", { lineHeight: "1.1", letterSpacing: "-0.01em", fontWeight: "800" }],
+          'body-lg': ["18px", { lineHeight: "1.6", fontWeight: "400" }],
+          'body-md': ["16px", { lineHeight: "1.5", fontWeight: "400" }],
+          'price-display': ["20px", { lineHeight: "1", fontWeight: "700" }],
+          'headline-md': ["24px", { lineHeight: "1.2", fontWeight: "700" }],
+          'display-lg': ["48px", { lineHeight: "1.1", letterSpacing: "-0.02em", fontWeight: "800" }],
+          'headline-sm': ["20px", { lineHeight: "1.2", fontWeight: "700" }]
+        }
+      }
+    }
+  }
+</script>
+
+<link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+
+
+<style>
+    .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    [data-weight="fill"] { font-variation-settings: 'FILL' 1; }
+    .input-field {
+        width: 100%;
+        padding: 12px 16px;
+        border: 1px solid var(--color-outline-variant);
+        border-radius: 0.125rem;
+        background-color: var(--color-surface);
+        font-family: 'Inter', sans-serif;
+        font-size: 16px;
+        color: var(--color-on-surface);
+        transition: border-color 0.2s;
+    }
+    .input-field:focus { outline: none; border-color: #e11d48; }
+    .input-field.field-error { border-color: #e11d48; }
+</style>
+
